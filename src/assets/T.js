@@ -24,10 +24,10 @@ const skins = [
       'steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S76561198965894492A39895002508D10099147034119371896',
   },
   {
-    image: 'B',
+    image: 'LOTUS',
     item: 'AK-47',
-    finish: 'B the Monster',
-    float: 0.06,
+    finish: 'Wild Lotus',
+    float: 0.25,
     inspect:
       'steam://rungame/730/76561202255233023/+csgo_econ_action_preview%20S76561198965894492A45852953056D904168701612835615',
   },
